@@ -37,7 +37,7 @@ lastBuilt <- function(version = "all") {
         stop("Bioconductor version not found")
 
     lastdates <- structure(
-        as.character(lastdates), .Names = names(lastdates)
+        as.character(lastdates), names = names(lastdates)
     )
     last_bioc_dates <- format(lubridate::mdy(lastdates), "%Y-%m-%d")
     names(last_bioc_dates) <- names(lastdates)
